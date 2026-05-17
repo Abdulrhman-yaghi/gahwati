@@ -1,0 +1,105 @@
+body{
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+}
+
+nav{
+    background-color: brown;
+    display: flex;
+    align-items:center;
+    height: 50px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: inline-block;
+}
+
+nav a:hover{
+    color: black;
+    background-color: white;
+}
+
+.logo{
+    font-weight: bold;
+    margin-left: 10px;
+    
+}
+
+.menu{
+    flex-grow:2;
+}
+
+#welcome{
+    color: white;
+    height: 60vh;
+    background-color:antiquewhite ;
+    background-image: url('https://imagerenderer.com/images/rendered/medium/framed-print/images-medium-5/black-espresso-and-coffee-beans-jorgegonzalez.jpg?imgWI=16&imgHI=11&sku=CFL4&mat1=&mat2=&t=0&b=0&l=0&r=0&off=0&frameW=0.375');
+    background-size: cover;
+    background-position: right;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding:35px;
+}
+
+#welcome h1{
+    margin: 0;
+    color: white;
+    font-size: 35px;
+}
+
+#welcome p{
+    margin: 0;
+}
+
+.btn{
+    margin-top:15px;
+    background-color: brown;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    font-family: 'Cairo', sans-serif;
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+
+#products header{
+    text-align: center;
+
+}
+
+#products h1{
+    font-size: 35px;
+}
+
+.list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.card{
+    border: 1px solid rgb(216, 206, 193);
+    border-radius: 5px;
+}
+.list div{
+    margin: 5px;
+    max-width: 400px;
+}
+
+.card img{
+    width: 100%;
+    border-top-right-radius: 5px;
+    border-top-left-radius:5px; 
+}
+
+footer{
+    background-color: brown;
+    text-align:center;
+    color: white;
+    padding: 15px;
+}
